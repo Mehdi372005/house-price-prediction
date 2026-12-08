@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Estimate | HousePrice AI</title>
+    <link rel="stylesheet" href="/static/result.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="/" class="logo">
+            <span class="logo-icon">⌂</span>
+            HousePrice <span>AI</span>
+        </a>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/prediction" class="nav-button">New Prediction</a>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+
+        <div class="page-heading">
+            <div class="eyebrow">PROPERTY VALUATION REPORT</div>
+            <h1>Your Property Estimate</h1>
+            <p>
+                Your estimated house price based on location,
+                size, rooms, and year of construction.
+            </p>
+        </div>
+
+        <section class="estimate-card">
+
+            <div class="status">
+                <span class="status-dot"></span>
+                Estimation Completed
+            </div>
+
+            <p class="estimate-label">ESTIMATED PROPERTY VALUE</p>
+
+            <h2 class="estimate-price">
+                € {{ prediction }}
+            </h2>
+
+            <p class="estimate-description">
+                Estimated using our Machine Learning model
+            </p>
+
+            <div class="estimate-divider"></div>
+
+            <div class="price-per-meter">
+                <div>
+                    <p>Estimated Price per m²</p>
+                    <h3>€ {{ price_per_m2 }}</h3>
+                </div>
+
+                <div class="meter-icon">€/m²</div>
+            </div>
+
+        </section>
+
+        <section class="details-section">
+
+            <div class="section-heading">
+                <h2>Property Overview</h2>
+                <p>Details used to calculate your estimate</p>
+            </div>
+
+            <div class="details-grid">
+
+                <div class="detail-card">
+                    <div class="detail-icon">▣</div>
+                    <p>Living Area</p>
+                    <h3>{{ surface }} <span>m²</span></h3>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-icon">▦</div>
+                    <p>Number of Rooms</p>
+                    <h3>{{ rooms }}</h3>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-icon">◷</div>
+                    <p>Year Built</p>
+                    <h3>{{ year }}</h3>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-icon">⌖</div>
+                    <p>Location</p>
+                    <h3>{{ city }}</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="information-card">
+            <div class="info-icon">i</div>
+
+            <div>
+                <h3>About this estimate</h3>
+                <p>
+                    This price is calculated using a Linear Regression
+                    Machine Learning model trained on synthetic housing
+                    data. It is intended for educational purposes and
+                    does not represent a professional property valuation.
+                </p>
+            </div>
+        </section>
+
+        <div class="actions">
+            <a href="/prediction" class="primary-button">
+                Make Another Prediction
+                <span>→</span>
+            </a>
+
+            <a href="/" class="secondary-button">
+                Back to Home
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 HousePrice  · CS50 Final Project</p>
+    </footer>
+
+</body>
+</html>
+
