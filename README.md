@@ -1,5 +1,5 @@
 # house price predection
-### video Demo : ( presentation video url)
+
 ### Descriptipn : 
 
 #### Project Oevrview 
